@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500&display=swap');
+
+:root {
+  --sans: 'Rubik', system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  font: 16px/24px var(--sans);
+  letter-spacing: 0;
+  color-scheme: light dark;
+  color: var(--color-text);
+  background: var(--color-page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --font-main: 'Rubik', system-ui, 'Segoe UI', Roboto, sans-serif;
+
+  --color-page: #f1f1f1;
+  --color-surface: #ffffff;
+  --color-text: #333333;
+  --color-text-muted: #666666;
+  --color-text-light: #888888;
+  --color-black: #000000;
+
+  --color-primary: #346df1;
+  --color-primary-soft: #ecf4ff;
+  --color-accent: #f8b200;
+  --color-brand-dark: #0c1c60;
+  --color-border: #cccccc;
+
+  --radius-card: 8px;
+  --radius-button: 4px;
+  --radius-pill: 16px;
+  --radius-progress: 999px;
+
+  --font-size-lg: 24px;
+  --line-height-lg: 30px;
+
+  --font-size-md: 16px;
+  --line-height-md: 24px;
+
+  --font-size-sm: 14px;
+  --line-height-sm: 20px;
+
+  --font-size-xs: 12px;
+  --line-height-xs: 18px;
+
+  --space-gap: 24px;
+  --space-gap-sm: 16px;
+
+  --sidebar-width: 320px;
+  --card-width: 318px;
+}
+
+body,
+p {
+  margin: 0;
+}
